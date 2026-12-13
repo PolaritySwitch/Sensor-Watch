@@ -58,6 +58,7 @@
 #include "astronomy_face.h"
 #include "tomato_face.h"
 #include "probability_face.h"
+#include "dice_face.h"
 #include "wake_face.h"
 #include "frequency_correction_face.h"
 #include "alarm_face.h"
